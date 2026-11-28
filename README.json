@@ -344,7 +344,7 @@
                 "id": 1182092885,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T23:12:57Z",
+                "last_commit": "2026-11-27T22:52:34Z",
                 "open_issues": 9,
                 "owner": "vinpatel",
                 "repo": "aeorank",
@@ -700,7 +700,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:38:46.481Z",
+    "last_updated": "2026-11-28T20:35:15.365Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Docusaurus resources. ",
