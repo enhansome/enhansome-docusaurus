@@ -45,8 +45,8 @@
                 "id": 460077424,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T18:09:58Z",
-                "open_issues": 84,
+                "last_commit": "2026-12-01T21:06:29Z",
+                "open_issues": 88,
                 "owner": "PaloAltoNetworks",
                 "repo": "docusaurus-openapi-docs",
                 "stars": 1108,
@@ -344,7 +344,7 @@
                 "id": 1182092885,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T21:54:15Z",
+                "last_commit": "2026-12-01T04:53:51Z",
                 "open_issues": 9,
                 "owner": "vinpatel",
                 "repo": "aeorank",
@@ -386,8 +386,8 @@
                 "id": 1025794517,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-27T11:56:43Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T09:04:21Z",
+                "open_issues": 3,
                 "owner": "portdeveloper",
                 "repo": "docusaurus-plugin-copy-page-button",
                 "stars": 19,
@@ -473,7 +473,7 @@
                 "open_issues": 3,
                 "owner": "karser",
                 "repo": "docusaurus-plugin-matomo",
-                "stars": 14,
+                "stars": 13,
                 "topics": [
                   "docusaurus",
                   "docusaurus-plugin",
@@ -700,7 +700,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:12:09.454Z",
+    "last_updated": "2026-12-02T11:18:41.804Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Docusaurus resources. ",
